@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "texts_url": "docs/texts_v2.json.gz",
+  "ui_url": "docs/2-ui_v2.zip",
+  "ui_sha256": "55db54b078d06a71f3f73d2edb2d97a75577eb94151cc8a5d366495a2cd770c9",
+  "ui_size": 1398484,
+  "audio_url": "docs/audio_v2.zip",
+  "audio_sha256": "df87b4aa585b4ec60150182b999694a2ebb5baeae0dc7aff2578b4f6bde9ede2",
+  "audio_size": 3314084,
+  "audio2_url": "docs/audio2_v2.zip",
+  "audio2_sha256": "ffaee4d1ca280f0a2726d4e6cf23b0a2e54f5b8a645cdc16a0a7c5f8485aeb4e",
+  "audio2_size": 3082012,
+  "audio3_url": "docs/audio3_v2.zip",
+  "audio3_sha256": "d1d9a01c5026dfbf9f9b83be50b0d96400a3afc111cbad85906b93f8e47671ab",
+  "audio3_size": 3146688,
+  "audio4_url": "docs/audio4_v2.zip",
+  "audio4_sha256": "1b2e4d3f0d7eaeebca5aa924a689fad45bdd23b72ca11ed1931c0dd05e3cdb0d",
+  "audio4_size": 2935316,
+  "sha256": "50e429a57fc09d95f21c840192359cf49296f3895ebdf6f6c85e3a8ff8caf3c0",
+  "size": 60,
+  "texts_sha256": "50e429a57fc09d95f21c840192359cf49296f3895ebdf6f6c85e3a8ff8caf3c0",
+  "texts_size": 60
+}
